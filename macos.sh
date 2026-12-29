@@ -14,6 +14,7 @@ defaults write -g NSAutomaticCapitalizationEnabled -bool false
 defaults write -g NSAutomaticQuoteSubstitutionEnabled -bool false
 
 defaults write com.apple.AppleMultitouchTrackpad Clicking -bool true
+defaults write -g com.apple.mouse.scaling -float 2.5
 defaults write -g com.apple.swipescrolldirection -bool false
 defaults write com.apple.universalaccess mouseDriverCursorSize -float 4.0
 
