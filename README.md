@@ -5,7 +5,7 @@ Apple silicon Mac向け。標準ターミナルで fish を使う。
 | ファイル | 内容 |
 |---|---|
 | `setup.sh` | Homebrew、アプリ、CLI、設定ファイル、macOS設定をまとめて適用 |
-| `Brewfile` | 基本CLI、Chrome、Google日本語入力、VS Code |
+| `Brewfile` | 基本CLI、Chrome、Google日本語入力、Nani、VS Code |
 | `Brewfile.private` | 私用Mac専用のアプリ |
 | `macos.sh` | 入力、トラックパッド、Finder、Dock、Spaces、スクリーンショット |
 | `.config/` | fish と Starship |

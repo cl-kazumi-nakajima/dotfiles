@@ -13,4 +13,5 @@ brew "xh"
 
 cask "google-chrome"
 cask "google-japanese-ime"
+cask "nani"
 cask "visual-studio-code"
