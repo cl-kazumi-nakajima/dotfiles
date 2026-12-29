@@ -15,6 +15,7 @@ defaults write -g NSAutomaticQuoteSubstitutionEnabled -bool false
 
 defaults write com.apple.AppleMultitouchTrackpad Clicking -bool true
 defaults write -g com.apple.swipescrolldirection -bool false
+defaults write com.apple.universalaccess mouseDriverCursorSize -float 4.0
 
 defaults write -g AppleShowAllExtensions -bool true
 defaults write com.apple.finder AppleShowAllFiles -bool true
