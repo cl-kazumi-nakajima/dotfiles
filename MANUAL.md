@@ -8,7 +8,7 @@
 - 業務用のGit名・メールを設定し、GitHubで認証する。必要ならSSH鍵を新規作成する。認証情報はリポジトリに置かない。
 - 会社MacではCodex、PostgreSQL、Redis、Terraformを業務で必要になった時点で追加する。私用MacのCodexアプリは `--private` で入る。
 
-## 確認
+## セットアップ後の動作確認
 
 - Caps LockがControlとして動き、キー長押しで連続入力する。
 - タップでクリックでき、スクロール方向が合っている。
