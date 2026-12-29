@@ -41,8 +41,7 @@ if "$private"; then
   "$brew" bundle --file "$repo_dir/Brewfile.private"
 fi
 
-mise=/opt/homebrew/bin/mise
-"$mise" use --global node@24 java@temurin-21
+/bin/bash "$repo_dir/setup-dev.sh"
 
 backup_dir=''
 install_config() {

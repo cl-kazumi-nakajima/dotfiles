@@ -7,6 +7,7 @@ Apple silicon Mac向け。標準ターミナルで fish を使う。
 | `setup.sh` | Homebrew、アプリ、CLI、設定ファイル、macOS設定をまとめて適用 |
 | `Brewfile` | 基本CLI、Chrome、Google日本語入力、Nani、VS Code |
 | `Brewfile.private` | 私用Mac専用のアプリ |
+| `setup-dev.sh` | miseで開発用ランタイムを導入。setup.shから呼び出す |
 | `macos.sh` | 入力、トラックパッド、Finder、Dock、Spaces、スクリーンショット |
 | `.config/` | fish と Starship |
 | `.gitconfig` | 既存のGitエイリアスと色設定。新Macの既存設定に追加する |
