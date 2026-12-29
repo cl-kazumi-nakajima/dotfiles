@@ -1,0 +1,13 @@
+# 私用Mac専用
+cask "bitwarden"
+cask "slack"
+cask "zoom"
+cask "dbeaver-community"
+cask "chatgpt"
+cask "claude"
+cask "claude-code"
+cask "codex-app"
+cask "discord"
+cask "google-japanese-ime"
+cask "nani"
+cask "notion"
