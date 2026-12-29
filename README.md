@@ -4,18 +4,18 @@ Apple silicon Mac向け。標準ターミナルで fish を使う。
 
 ## 初回セットアップ
 
-標準ターミナルで、使うMacのコマンドを1つ実行する。[実行内容を確認する](bootstrap.sh)
+標準ターミナル（zsh または fish）で、使うMacのコマンドを1つ実行する。[実行内容を確認する](bootstrap.sh)
 
 **私用Mac**（私用アプリを含む）
 
 ```bash
-script=$(curl -fsSL https://raw.githubusercontent.com/cl-kazumi-nakajima/dotfiles/main/bootstrap.sh) && /bin/bash -c "$script" bootstrap --private
+/bin/bash -c 'script=$(curl -fsSL https://raw.githubusercontent.com/cl-kazumi-nakajima/dotfiles/main/bootstrap.sh) && eval "$script"' bootstrap --private
 ```
 
 **会社Mac**
 
 ```bash
-script=$(curl -fsSL https://raw.githubusercontent.com/cl-kazumi-nakajima/dotfiles/main/bootstrap.sh) && /bin/bash -c "$script" bootstrap
+/bin/bash -c 'script=$(curl -fsSL https://raw.githubusercontent.com/cl-kazumi-nakajima/dotfiles/main/bootstrap.sh) && eval "$script"' bootstrap
 ```
 
 Homebrew、GitHub CLI、Bitwardenを両方のMacに導入する。GitHub CLIが未認証ならBitwardenが開き、 `gh auth login` が始まる。Gitの認証には `Yes` を選び、表示されたコードをブラウザに入力する。認証後はHTTPSで `~/dotfiles` にcloneし、自動でセットアップを続ける。
