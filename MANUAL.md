@@ -8,11 +8,6 @@
 - 業務用のGit名・メールを設定し、GitHubで認証する。必要ならSSH鍵を新規作成する。認証情報はリポジトリに置かない。
 - 会社MacではCodex、PostgreSQL、Redis、Terraformを業務で必要になった時点で追加する。私用MacのCodexアプリは `--private` で入る。
 
-## 私用Macで追加するもの
-
-- 必要に応じて、App Storeや公式の配布元から Kindle、Day One、Goodnotes、LINE、Microsoft To Do、Spark、Xcode、マイナポータル、e-Tax を入れる。
-- Chromeにサインインし、Google Docs・Sheets・Slidesのショートカットや Notion Web Clipper を確認する。
-
 ## 確認
 
 - Caps LockがControlとして動き、キー長押しで連続入力する。
