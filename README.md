@@ -22,4 +22,4 @@ bash setup.sh --private  # 私用Mac。基本セットと私用アプリ
 
 Command Line Toolsのインストールを求められた場合は、完了後に同じコマンドを再実行する。Homebrewの初回導入では管理者認証が求められることがある。差分のある既存設定ファイルは `~/.dotfiles-backup.*` に退避する。スクリプト完了後は [手動設定](MANUAL.md) に進む。
 
-Node.jsとpnpmはプロジェクトの指定を確認してから導入する。現Macの通常シェルはHomebrew版のNode.js 26.12.0とpnpm 12.14.0を使用。新Macのバージョンと導入経路は未確定。asdf、Ruby、Ghostty、BetterTouchTool、Clipyは追加インストールしない。
+会社Mac・私用Macともに mise で Node.js 24 と Temurin JDK 21 を導入し、グローバルの既定値にする。プロジェクトに mise のバージョン指定があれば、その指定が優先される。pnpm はプロジェクトで必要になった時点で導入する。asdf、Ruby、Ghostty、BetterTouchTool、Clipyは追加インストールしない。
