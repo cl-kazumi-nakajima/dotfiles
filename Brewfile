@@ -12,4 +12,5 @@ brew "jq"
 brew "xh"
 
 cask "google-chrome"
+cask "google-japanese-ime"
 cask "visual-studio-code"
