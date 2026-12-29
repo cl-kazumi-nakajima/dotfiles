@@ -25,5 +25,6 @@ defaults write com.apple.finder FXPreferredViewStyle -string Nlsv
 defaults write com.apple.dock autohide -bool true
 defaults write com.apple.dock mru-spaces -bool false
 defaults write com.apple.screencapture location -string "$HOME/Desktop"
+defaults -currentHost write com.apple.controlcenter BatteryShowPercentage -bool true
 
 printf '%s\n' 'ログアウトして入り直した後、設定を確認する。'

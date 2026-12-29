@@ -12,6 +12,7 @@
 
 - Caps LockがControlとして動き、キー長押しで連続入力する。
 - タップでクリックでき、スクロール方向が合っている。
+- メニューバーにバッテリー残量が％で表示される。出ない場合は「システム設定 → メニューバー → バッテリー → バッテリーオプション」で「割合（%）を表示」をオンにする。
 - Finderの表示、Dockの自動非表示、Spacesの順序、スクリーンショットの保存先を確認する。Dockの固定アプリと順番は移行対象外。
 - 標準ターミナルでfish、Starship、mise、direnvが動く。ホームディレクトリで `node --version` と `javac -version` を実行し、Node.js 24 と JDK 21 を確認する。
 - Kotlinの学習では、Gradle Wrapper付きのKotlin/JVMプロジェクトを開き、プロジェクトのディレクトリで `./gradlew test` を実行する。
