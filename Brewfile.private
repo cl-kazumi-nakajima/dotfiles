@@ -1,5 +1,4 @@
 # 私用Mac専用
-cask "bitwarden"
 cask "slack"
 cask "zoom"
 cask "dbeaver-community"

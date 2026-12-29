@@ -11,6 +11,7 @@ brew "fd"
 brew "jq"
 brew "xh"
 
+cask "bitwarden"
 cask "google-chrome"
 cask "google-japanese-ime"
 cask "nani"
