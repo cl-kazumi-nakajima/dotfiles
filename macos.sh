@@ -7,7 +7,7 @@ if [[ $(uname -s) != Darwin || $EUID -eq 0 ]]; then
 fi
 
 defaults write -g KeyRepeat -int 2
-defaults write -g InitialKeyRepeat -int 25
+defaults write -g InitialKeyRepeat -int 15
 defaults write -g ApplePressAndHoldEnabled -bool false
 defaults write -g NSAutomaticSpellingCorrectionEnabled -bool false
 defaults write -g NSAutomaticCapitalizationEnabled -bool false
