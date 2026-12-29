@@ -13,13 +13,8 @@ if (( $# > 1 )); then
   exit 2
 fi
 
-if [[ $(uname -s) != Darwin || $EUID -eq 0 ]] ||
-   [[ $(sysctl -n hw.optional.arm64 2>/dev/null) != 1 ]]; then
-  printf '%s\n' 'Apple silicon Macの通常ユーザーで実行する。' >&2
-  exit 1
-fi
-if [[ $(uname -m) != arm64 ]]; then
-  printf '%s\n' 'Rosettaを使わずに標準ターミナルを起動して再実行する。' >&2
+if [[ $(uname -s) != Darwin || $EUID -eq 0 ]]; then
+  printf '%s\n' 'macOSの通常ユーザーで実行する。' >&2
   exit 1
 fi
 
