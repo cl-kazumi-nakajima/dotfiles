@@ -5,7 +5,7 @@
 - キーボード設定の「修飾キー」でCaps LockをControlにする。⌘と⌥の入れ替えは、必要な外付けキーボードだけに設定する。
 - [Paco公式](https://paco.tools/ja)からインストールする。macOS 26以降とApple siliconが必要。初回権限とライセンスを設定する。
 - VS Codeで同じアカウントにサインインし、Settings Syncを有効にする。設定、キーバインド、拡張機能の復元を確認する。
-- 業務用のGit名・メールを設定し、GitHubで認証する。必要ならSSH鍵を新規作成する。認証情報はリポジトリに置かない。
+- Gitの名前とメールアドレスを用途に合わせて設定し、`gh auth status` でアカウントを確認する。認証情報はリポジトリに置かない。
 - 会社MacではCodex、PostgreSQL、Redis、Terraformを業務で必要になった時点で追加する。私用MacのCodexアプリは `--private` で入る。
 
 ## セットアップ後の動作確認

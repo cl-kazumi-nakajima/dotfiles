@@ -75,7 +75,4 @@ if ! "$git_cmd" config --global --get-all include.path | grep -Fx -- "$git_inclu
 fi
 
 /bin/bash "$repo_dir/macos.sh"
-if "$private"; then
-  /bin/bash "$repo_dir/setup-ssh.sh"
-fi
 printf '残りの手動設定: %s\n' "$repo_dir/MANUAL.md"
