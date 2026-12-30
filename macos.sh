@@ -17,6 +17,12 @@ defaults write com.apple.AppleMultitouchTrackpad Clicking -bool true
 defaults write -g com.apple.mouse.scaling -float 2.5
 defaults write -g com.apple.swipescrolldirection -bool false
 defaults write com.apple.universalaccess mouseDriverCursorSize -float 4.0
+# ポインタの枠線は白、塗りつぶしはピンク
+defaults write com.apple.universalaccess cursorOutline -dict \
+  red -float 1 green -float 1 blue -float 1 alpha -float 1
+defaults write com.apple.universalaccess cursorFill -dict \
+  red -float 1 green "<real>0.61683482926769695</real>" blue "<real>0.84285174407595165</real>" alpha -float 1
+defaults write com.apple.universalaccess cursorIsCustomized -bool true
 
 defaults write -g AppleShowAllExtensions -bool true
 defaults write com.apple.finder AppleShowAllFiles -bool true
