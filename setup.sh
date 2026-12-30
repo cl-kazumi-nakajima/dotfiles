@@ -21,16 +21,6 @@ fi
 repo_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
 cd "$repo_dir"
 
-# 保護されたファイルを開けるかだけ確認し、内容は読み取らない。
-if ! : 2>/dev/null < "/Library/Application Support/com.apple.TCC/TCC.db"; then
-  printf '%s\n' \
-    'フルディスクアクセスを確認できないため、セットアップを停止します。' \
-    '「システム設定」→「プライバシーとセキュリティ」→「フルディスクアクセス」で実行元のアプリ（ターミナルなど）を許可してください。' \
-    'アプリを完全に終了して開き直し、次のコマンドを実行してください。' >&2
-  printf 'bash %q%s\n' "$repo_dir/setup.sh" "${1:+ $1}" >&2
-  exit 1
-fi
-
 if ! xcode-select -p >/dev/null 2>&1 || ! xcrun --find clang >/dev/null 2>&1; then
   xcode-select --install || true
   printf '%s\n' 'Command Line Toolsのインストール後、同じコマンドを再実行する。' >&2

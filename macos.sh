@@ -6,26 +6,6 @@ if [[ $(uname -s) != Darwin || $EUID -eq 0 ]]; then
   exit 1
 fi
 
-# defaults は保護されたドメインへの書き込み拒否を汎用エラーで返すことがある。
-defaults() {
-  local message status
-  if message=$(LC_ALL=C command defaults "$@" 2>&1); then
-    if [[ -n $message ]]; then printf '%s\n' "$message"; fi
-    return 0
-  else
-    status=$?
-  fi
-  printf '%s\n' "$message" >&2
-  case "$message" in
-    *"Operation not permitted"*|*"Permission denied"*|*"Could not write domain"*|*"権限がありません"*|*"許可されていません"*)
-      printf '%s\n' \
-        '書き込み権限を確認してください。「システム設定」→「プライバシーとセキュリティ」→「フルディスクアクセス」で実行元のアプリ（ターミナルなど）を許可してください。' \
-        'アプリを完全に終了して開き直し、macos.sh を再実行してください。' >&2
-      ;;
-  esac
-  return "$status"
-}
-
 defaults write -g KeyRepeat -int 2
 defaults write -g InitialKeyRepeat -int 15
 defaults write -g ApplePressAndHoldEnabled -bool false
@@ -36,13 +16,6 @@ defaults write -g NSAutomaticQuoteSubstitutionEnabled -bool false
 defaults write com.apple.AppleMultitouchTrackpad Clicking -bool true
 defaults write -g com.apple.mouse.scaling -float 2.5
 defaults write -g com.apple.swipescrolldirection -bool false
-defaults write com.apple.universalaccess mouseDriverCursorSize -float 4.0
-# ポインタの枠線は白、塗りつぶしはピンク
-defaults write com.apple.universalaccess cursorOutline -dict \
-  red -float 1 green -float 1 blue -float 1 alpha -float 1
-defaults write com.apple.universalaccess cursorFill -dict \
-  red -float 1 green "<real>0.61683482926769695</real>" blue "<real>0.84285174407595165</real>" alpha -float 1
-defaults write com.apple.universalaccess cursorIsCustomized -bool true
 
 defaults write -g AppleShowAllExtensions -bool true
 defaults write com.apple.finder AppleShowAllFiles -bool true
