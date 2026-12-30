@@ -6,6 +6,26 @@ if [[ $(uname -s) != Darwin || $EUID -eq 0 ]]; then
   exit 1
 fi
 
+# defaults は保護されたドメインへの書き込み拒否を汎用エラーで返すことがある。
+defaults() {
+  local message status
+  if message=$(LC_ALL=C command defaults "$@" 2>&1); then
+    if [[ -n $message ]]; then printf '%s\n' "$message"; fi
+    return 0
+  else
+    status=$?
+  fi
+  printf '%s\n' "$message" >&2
+  case "$message" in
+    *"Operation not permitted"*|*"Permission denied"*|*"Could not write domain"*|*"権限がありません"*|*"許可されていません"*)
+      printf '%s\n' \
+        '書き込み権限を確認してください。「システム設定」→「プライバシーとセキュリティ」→「フルディスクアクセス」で実行元のアプリ（ターミナルなど）を許可してください。' \
+        'アプリを完全に終了して開き直し、macos.sh を再実行してください。' >&2
+      ;;
+  esac
+  return "$status"
+}
+
 defaults write -g KeyRepeat -int 2
 defaults write -g InitialKeyRepeat -int 15
 defaults write -g ApplePressAndHoldEnabled -bool false
