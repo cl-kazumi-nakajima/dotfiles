@@ -34,8 +34,8 @@ defaults write com.apple.dock autohide -bool true
 defaults write com.apple.dock mru-spaces -bool false
 defaults write com.apple.screencapture location -string "$HOME/Desktop"
 
-# スクリーンショットの5項目だけを更新する。
-set_screenshot_shortcut() {
+# 指定したショートカットだけを更新する。
+set_shortcut() {
   local id=$1 ascii=$2 keycode=$3 modifiers=$4
   defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add "$id" \
     "<dict><key>enabled</key><true/><key>value</key><dict>
@@ -44,11 +44,12 @@ set_screenshot_shortcut() {
       </array></dict></dict>"
 }
 
-set_screenshot_shortcut 28 51 20 1179648  # ⇧⌘3 全画面を保存
-set_screenshot_shortcut 29 51 20 1441792  # ⌃⇧⌘3 全画面をコピー
-set_screenshot_shortcut 30 52 21 393216   # ⌃⇧4 選択範囲を保存
-set_screenshot_shortcut 31 52 21 1179648  # ⇧⌘4 選択範囲をコピー
-set_screenshot_shortcut 184 53 23 1179648 # ⇧⌘5 撮影・収録オプション
+set_shortcut 27 65535 48 524288 # ⌥Tab 同じアプリの次のウインドウへ切り替え
+set_shortcut 28 51 20 1179648  # ⇧⌘3 全画面を保存
+set_shortcut 29 51 20 1441792  # ⌃⇧⌘3 全画面をコピー
+set_shortcut 30 52 21 393216   # ⌃⇧4 選択範囲を保存
+set_shortcut 31 52 21 1179648  # ⇧⌘4 選択範囲をコピー
+set_shortcut 184 53 23 1179648 # ⇧⌘5 撮影・収録オプション
 
 defaults -currentHost write com.apple.controlcenter BatteryShowPercentage -bool true
 
