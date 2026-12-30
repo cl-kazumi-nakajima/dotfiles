@@ -6,7 +6,8 @@
 - 「システム設定」→「アクセシビリティ」→「ディスプレイ」→「ポインタ」で、サイズを最大（4倍）にする。枠線の色は白（`#FFFFFF`）、塗りつぶしの色はピンク（`#FF9DD7`）にする。
 - [Paco公式](https://paco.tools/ja)からインストールする。macOS 26以降とApple siliconが必要。初回権限とライセンスを設定する。
 - VS Codeで同じアカウントにサインインし、Settings Syncを有効にする。設定、キーバインド、拡張機能の復元を確認する。
-- Gitの名前とメールアドレスを用途に合わせて設定し、`gh auth status` でアカウントを確認する。認証情報はリポジトリに置かない。
+- 各リポジトリで `git config --local user.name "表示名"` と `git config --local user.email "メールアドレス"` を実行する。メールを公開したくない場合はGitHubの「Settings → Emails」にあるnoreplyアドレスを使い、ユーザー名変更後も確認する。
+- 初回コミット前に `git var GIT_AUTHOR_IDENT` と `git var GIT_COMMITTER_IDENT` で記録される名前とメールを確認する。`gh auth status` でアカウントも確認する。認証情報はリポジトリに置かない。
 - 会社MacではCodex、PostgreSQL、Redis、Terraformを業務で必要になった時点で追加する。私用MacのCodexアプリは `--private` で入る。
 
 ## セットアップ後の動作確認

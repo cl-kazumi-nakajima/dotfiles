@@ -20,7 +20,7 @@ Apple silicon Mac向け。標準ターミナルで fish を使う。
 
 Homebrew、GitHub CLI、Bitwardenを両方のMacに導入する。GitHub CLIが未認証ならBitwardenが開き、 `gh auth login` が始まる。Gitの認証には `Yes` を選び、表示されたコードをブラウザに入力する。認証後はHTTPSで `~/dotfiles` にcloneし、自動でセットアップを続ける。
 
-完了したら [手動設定と動作確認](MANUAL.md) に進む。
+Gitの名前とメールアドレスは手動で設定する。セットアップ後はOSのユーザー情報からの自動補完が無効になり、どちらかが未設定だとコミットできない。既存の設定は引き続き使われるため、初回コミット前に [手動設定と動作確認](MANUAL.md) で確認する。
 
 ## 再実行
 
